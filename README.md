@@ -98,7 +98,7 @@ NoSQL (MongoDB):
 Orders for a future implementation, to keep embedded items
 
 This hybrid model balances read efficiency and normalized references.
-
+```
 ## Diagrams
 ### SQL ERD (MySQL)
 
