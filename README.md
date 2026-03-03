@@ -50,10 +50,13 @@ The system handles:
 ```bash
 git clone <https://github.com/veromarti/M4-PD.git>
 cd M4-PD
+```
 
 2. Install dependencies
-
+   
+```bash
 npm install
+```
 
 Configure environment
 
@@ -69,7 +72,9 @@ CSV_PATH=./data/file.csv
 
 3. Run migration script
 
+```bash
 node scripts/initDatabases.js
+```
 
 This will parse file.csv and insert data into MySQL and MongoDB.
 
@@ -77,7 +82,9 @@ Idempotent logic ensures clients/orders/products are not duplicated.
 
 4. Start backend
 
+```
 npm run dev
+```
 
 5. Access frontend
 
@@ -98,7 +105,7 @@ NoSQL (MongoDB):
 Orders for a future implementation, to keep embedded items
 
 This hybrid model balances read efficiency and normalized references.
-```
+
 ## Diagrams
 ### SQL ERD (MySQL)
 
@@ -124,7 +131,6 @@ Products
 - price
 - supplier_id (FK -> supplier.id)
 - category (ENUM)
-
 
 1NF: atomic fields
 
