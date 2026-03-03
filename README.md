@@ -62,6 +62,7 @@ Configure environment
 
 Create .env with:
 
+```
 PORT=1115
 MYSQL_HOST=localhost
 MYSQL_USER=root
@@ -69,6 +70,7 @@ MYSQL_PASSWORD=your_password
 DATABASE_NAME=megastoreDB
 MONGO_URI=mongodb://user:password@host:port/dbname
 CSV_PATH=./data/file.csv
+```
 
 3. Run migration script
 
